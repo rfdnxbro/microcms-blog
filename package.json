@@ -18,7 +18,7 @@
     "printWidth": 100
   },
   "engines": {
-    "node": ">=22.x"
+    "node": ">=22.24.0"
   },
   "overrides": {
     "postcss": "^8.5.23",
